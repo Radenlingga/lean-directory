@@ -1321,5 +1321,45 @@
       "status": "indexed-external",
       "note": "Pinned to 4e44fb2; the Lean package is in lean/ (lean-svm d27a8bf). The repository's axiom census checks 49 headline theorems and every LeanBunker declaration for sorry, native_decide, bv_decide and axioms beyond propext, Classical.choice and Quot.sound. SPEC invariants I1 to I3, I5 to I8 and I15 to I17 are proved about a state-machine model; no theorem relates the handlers to the model. On the handler code, in lean-svm's semantics: verifier CPIs target the pinned verifier, Execute makes no CPI without a pending, approved, hash-matching proposal, ExecuteWithSigs makes none below threshold (entry count only, not signature validity), and Execute bumps the nonce by one assuming the CPI callee leaves it alone. The stake CPI target is not proved. Falcon-512 is checked by a separate Rust program (7kU2N9ZLbjvFLBUnMD3PLQqsD65TAH8JUyzkz7utDymX) called by CPI. Devnet program DpYnhiu1auwMJtEYmefkSKDVw82aFmGSMArnG7XzEp55. On 10 Dec both devnet ELF hashes equalled those in docs/LEAN.md; Lean Directory compared hashes and did not rebuild. Both programs are upgradeable by one key. Not affiliated with toly; no third-party audit; devnet demo only."
     }
+  },
+  {
+    "category": "agent",
+    "github": {
+      "indexedAt": "2026-12-12T15:00:03Z",
+      "language": "Lean",
+      "pushedAt": "2026-12-12T15:00:03Z",
+      "stars": 0
+    },
+    "install": {
+      "cli": "git clone https://github.com/Radenlingga/proof-drift-watcher.git && cd proof-drift-watcher && lake build",
+      "lakeRequire": "[[require]]\nname = \"proof-drift-watcher\"\ngit = \"https://github.com/Radenlingga/proof-drift-watcher\"\nrev = \"d342ff685151e31ca1e2a1b261531d074b2601a2\""
+    },
+    "lean": {
+      "requiresMathlib": false,
+      "rootModule": "ProofDriftWatcher",
+      "toolchain": "leanprover/lean4:v4.36.0"
+    },
+    "license": "MIT",
+    "packageName": "Radenlingga/proof-drift-watcher",
+    "repository": {
+      "defaultBranch": "main",
+      "owner": "Radenlingga",
+      "repo": "proof-drift-watcher",
+      "url": "https://github.com/Radenlingga/proof-drift-watcher"
+    },
+    "slug": "proof-drift-watcher",
+    "solana": {
+      "programs": [
+        "SPL-Token"
+      ],
+      "useCase": "A builder pins the deployed bytecode hash and upgrade authority next to a Lean proof and runs the watcher in CI so an upgrade or authority transfer fails the build."
+    },
+    "summary": "Checks that a deployed Solana program still matches the bytecode hash and upgrade authority pinned by its Lean proof, with CI exit codes for ok, drift, and error.",
+    "tier": "ecosystem",
+    "verification": {
+      "note": "Metadata and lean-toolchain read from the GitHub repository.",
+      "status": "indexed-external"
+    },
+    "version": "d342ff685151e31ca1e2a1b261531d074b2601a2"
   }
 ]
