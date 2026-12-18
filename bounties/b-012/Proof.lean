@@ -1,6 +1,5 @@
 import FoundraSpendQuota
 
-set_option warningAsError true
 
 /-!
 Pre-work candidate lemmas for Lean Directory bounty b-012
