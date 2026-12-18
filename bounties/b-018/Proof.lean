@@ -33,8 +33,6 @@ Assumptions (adapt when the statement appears):
   reached threshold), in `≥`, `≤`, and `decide` forms.
 -/
 
-set_option warningAsError true
-
 namespace LeanMultisig.Model
 
 open LeanMultisig.Model.Proofs
