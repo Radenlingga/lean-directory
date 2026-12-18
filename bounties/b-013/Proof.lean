@@ -1,6 +1,5 @@
 import FoundraSpendQuota
 
-
 open LeanSVM LeanSVM.Verify
 
 namespace Foundra.SpendQuota
@@ -221,7 +220,7 @@ theorem reserveQuota_ok_memEqOutside {quota authority : AccountView}
       (memEqOutside_writeU64_span72 hfits (off := 64) (by decide) rfl)
       (memEqOutside_writeU64_span72 hfits (off := 56) (by decide) rfl)
 
-/-- A successful initialize writes only inside the quota's 72 data bytes
+/-- A successful init writes only inside the quota's 72 data bytes
 (authority key at offset 8, then budget/cap/reserved/sequence/version). -/
 theorem initializeQuota_ok_memEqOutside {quota authority : AccountView}
     {budget perRequest : UInt64} {state result : SvmState}
