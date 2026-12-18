@@ -10,7 +10,7 @@ option flags".
 Assumptions (adapt when the statement appears):
 * Names and signatures are as in the cloned repo at commit
   4e44fb2329654a3661d363543300993484d6efaf, Lean package in `lean/`,
-  module `LeanBunker.Action`: `Action.decode (p : Ptr) (len : UInt64) :
+  file `LeanBunker.Action`: `Action.decode (p : Ptr) (len : UInt64) :
   SolanaM ActionView`, tag byte at `p`, lengths 73/65/(36..84)/899/2
   for tags 0/1/2/3/4, `Option` flags read by `Action.takeOpt`.
 * "Accepts" is `Action.decode p len s = .ok v s'`. Decoding is pure
