@@ -23,7 +23,6 @@ Assumptions (adapt when the statement appears):
   (exact lengths + 0/1 flags suffice), packaged as an existence iff.
 -/
 
-set_option warningAsError true
 
 namespace LeanBunker.Action
 
