@@ -33,6 +33,7 @@ Assumptions (adapt when the statement appears):
   reached threshold), in `≥`, `≤`, and `decide` forms.
 -/
 
+
 namespace LeanMultisig.Model
 
 open LeanMultisig.Model.Proofs
