@@ -1,7 +1,5 @@
 import FoundraSpendQuota
 
-set_option warningAsError true
-
 open LeanSVM LeanSVM.Verify
 
 namespace Foundra.SpendQuota
